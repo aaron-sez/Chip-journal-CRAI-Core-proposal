@@ -25,6 +25,9 @@ Here is a clean file breakdown from start to finish:
 5) experiments/run_seu_stress.py: A dedicated Monte Carlo experiment runner that executes stress tests across SEU error rates ($10^{-6}$ to $10^{-3}$) to generate the resilience curves detailed in our paper.
 
 ================================EXECUTION================================
+**Note**: Depending on when you execute the code, you may need to update the dependencies.
+
+
 ## 🚀 Getting Started and Execution Steps
 
 To set up the simulation environment and execute the CRAI-Core framework locally, follow the steps below:
@@ -56,3 +59,5 @@ python crai_core_simulator.py --model "ResNet-50" --accuracy 76.1 --seu_rate 1e-
 5. Run the SEU Fault-Resilience Stress Test
 To reproduce the Monte Carlo single-event upset (SEU) stress-testing evaluation across custom error rates:
 python experiments/run_seu_stress.py --error_rate 1e-3 --runs 5000
+
+
