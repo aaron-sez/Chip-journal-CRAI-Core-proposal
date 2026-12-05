@@ -1,7 +1,7 @@
 """
-Filename: crai_core_simulator.py
-Author: CRAI-Core Research Team
-Description: Production-grade master orchestration framework for the CRAI-Core 
+Filename: safe_cod_simulator.py
+Author: SAFE-CoD Research Team
+Description: Production-grade master orchestration framework for the SAFE-CoD 
              hardware-software co-design pipeline. Bridges Phase 1 (Profiling), 
              Phase 2 (Compilation), and Phase 3 (Runtime Execution).
 """
@@ -38,7 +38,7 @@ class LayerConfig:
 
 class CRAICoreSimulator:
     """
-    Master Simulation Engine for CRAI-Core (Co-designed Robust AI Infrastructure).
+    Master Simulation Engine for SAFE-CoD (Co-designed Robust AI Infrastructure).
     Orchestrates 13 functional nodes across the three execution phases.
     """
     def __init__(self, model_name: str, target_accuracy: float, seu_error_rate: float):
@@ -60,12 +60,12 @@ class CRAICoreSimulator:
             LayerConfig("classifier_fc", 512, 1000, (1, 1), 6.5)
         ]
         
-        logging.info("Initialized CRAI-Core Simulator for model: %s", self.model_name)
+        logging.info("Initialized SAFE-CoD Simulator for model: %s", self.model_name)
 
     def execute_complete_pipeline(self) -> Dict[str, Any]:
         """Executes the complete 13-node execution pipeline sequentially."""
         logging.info("==================================================")
-        logging.info("STARTING CRAI-CORE 13-NODE PIPELINE EXECUTION")
+        logging.info("STARTING SAFE-CoD 13-NODE PIPELINE EXECUTION")
         logging.info("==================================================")
         
         start_time = time.time()
@@ -250,7 +250,7 @@ class CRAICoreSimulator:
 
 # --- Command Line Execution Interface ---
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Run CRAI-Core Master Simulation Pipeline")
+    parser = argparse.ArgumentParser(description="Run SAFE-CoD Master Simulation Pipeline")
     parser.add_argument("--model", type=str, default="ResNet-50", help="Target DNN model architecture")
     parser.add_argument("--accuracy", type=float, default=76.1, help="Target baseline accuracy")
     parser.add_argument("--seu_rate", type=float, default=1e-3, help="SEU fault injection rate per bit-cycle")
