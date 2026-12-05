@@ -36,7 +36,7 @@ def run_stress_test(error_rate: float, runs: int):
     return retention_rate
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Run CRAI-Core SEU Fault Stress Test")
+    parser = argparse.ArgumentParser(description="Run SAFE-CoD SEU Fault Stress Test")
     parser.add_argument("--error_rate", type=float, default=1e-3, help="SEU error rate per bit-cycle")
     parser.add_argument("--runs", type=int, default=5000, help="Number of Monte Carlo simulation runs")
     args = parser.parse_args()
