@@ -1,4 +1,4 @@
-name: CRAI-Core CI Pipeline
+name: SAFE-CoD CI Pipeline
 
 on:
   push:
@@ -30,7 +30,7 @@ jobs:
 
     - name: Run Master Simulation Pipeline
       run: |
-        python crai_core_simulator.py --model "ResNet-50" --seu_rate 1e-3
+        python safe_cod_simulator.py --model "ResNet-50" --seu_rate 1e-3
 
     - name: Run SEU Stress Test Experiment
       run: |
