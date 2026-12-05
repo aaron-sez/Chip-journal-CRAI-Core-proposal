@@ -1,4 +1,4 @@
-CRAI-Core/
+SAFE-CoD/
 │
 ├── README.md               # Project documentation and setup instructions
 ├── requirements.txt        # Python dependency manifest (NumPy, PyTorch, etc.)
@@ -30,13 +30,13 @@ Here is a clean file breakdown from start to finish:
 
 ## 🚀 Getting Started and Execution Steps
 
-To set up the simulation environment and execute the CRAI-Core framework locally, follow the steps below:
+To set up the simulation environment and execute the SAFE-CoD framework locally, follow the steps below:
 
 ### 1. Clone the Repository
 Open your terminal and clone the project to your local machine:
 ```bash
-git clone [https://github.com/your-username/CRAI-Core.git](https://github.com/your-username/CRAI-Core.git)
-cd CRAI-Core
+git clone [https://github.com/your-username/SAFE-CoD.git](https://github.com/your-username/SAFE-CoD.git)
+cd SAFE-CoD
 
 2. Create a Virtual Environment (Recommended, to work with Python and to install dependencies cleanly, etc.)
 # On macOS and Linux
@@ -53,7 +53,7 @@ pip install --upgrade pip
 pip install -r requirements.txt
 
 4. Run the Master Simulation Pipeline
-To execute the complete 13-node CRAI-Core simulation pipeline (covering Phase 1 profiling, Phase 2 compilation, and Phase 3 runtime execution):
+To execute the complete 13-node SAFE-CoD simulation pipeline (covering Phase 1 profiling, Phase 2 compilation, and Phase 3 runtime execution):
 python crai_core_simulator.py --model "ResNet-50" --accuracy 76.1 --seu_rate 1e-3
 
 5. Run the SEU Fault-Resilience Stress Test
